@@ -21,3 +21,9 @@ https://tevy.dev/models/cordless-drill
 Horizon carrier uses scaled freighter and optional imported hangar module, CC0: https://tevy.dev/models/scifi-hangar (v2 LOD1).
 
 Astronaut in Spacesuit, tevy, CC0 1.0, https://tevy.dev/models/astronaut/v1/lod1.glb (remote).
+
+Wildlife models, remote, CC0 1.0:
+https://tevy.dev/models/roe-deer/v1/lod1.glb
+https://tevy.dev/models/mountain-hare/v1/lod1.glb
+https://tevy.dev/models/moose/v1/lod1.glb
+https://tevy.dev/models/red-fox/v1/lod1.glb
