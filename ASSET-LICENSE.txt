@@ -27,3 +27,5 @@ https://tevy.dev/models/roe-deer/v1/lod1.glb
 https://tevy.dev/models/mountain-hare/v1/lod1.glb
 https://tevy.dev/models/moose/v1/lod1.glb
 https://tevy.dev/models/red-fox/v1/lod1.glb
+
+Additional CC0 tevy assets: recurve-bow/v1/lod1.glb, camp-hatchet/v1/lod0.glb, claw-hammer/v1/lod1.glb, battle-axe/v1/lod1.glb. https://tevy.dev/models
