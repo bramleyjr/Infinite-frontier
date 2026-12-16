@@ -3,3 +3,9 @@ Source: https://tevy.dev/models/scifi-dropship
 License: CC0 1.0 Universal, as declared in original GLB asset metadata.
 https://creativecommons.org/publicdomain/zero/1.0/
 Three.js r179.1 and its model decoders are loaded from jsDelivr at runtime.
+
+Optional runtime assets (CC0 per tevy.dev source pages):
+https://tevy.dev/models/scifi-freighter
+https://tevy.dev/models/scifi-fighter
+https://tevy.dev/models/scots-pine
+Remote GLB files not bundled; first online load attempts download.
