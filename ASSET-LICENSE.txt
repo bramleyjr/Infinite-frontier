@@ -17,3 +17,5 @@ https://tevy.dev/models/bracken-fern
 https://tevy.dev/models/tree-stump-fresh
 https://tevy.dev/models/chainsaw
 https://tevy.dev/models/cordless-drill
+
+Horizon carrier uses scaled freighter and optional imported hangar module, CC0: https://tevy.dev/models/scifi-hangar (v2 LOD1).
