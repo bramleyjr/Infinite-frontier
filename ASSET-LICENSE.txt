@@ -9,3 +9,11 @@ https://tevy.dev/models/scifi-freighter
 https://tevy.dev/models/scifi-fighter
 https://tevy.dev/models/scots-pine
 Remote GLB files not bundled; first online load attempts download.
+
+New optional CC0 nature and tool assets:
+https://tevy.dev/models/aspen
+https://tevy.dev/models/half-buried-boulder
+https://tevy.dev/models/bracken-fern
+https://tevy.dev/models/tree-stump-fresh
+https://tevy.dev/models/chainsaw
+https://tevy.dev/models/cordless-drill
