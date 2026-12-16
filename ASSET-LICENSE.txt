@@ -1,0 +1,5 @@
+Sci-Fi Dropship v1 LOD0, tevy.dev
+Source: https://tevy.dev/models/scifi-dropship
+License: CC0 1.0 Universal, as declared in original GLB asset metadata.
+https://creativecommons.org/publicdomain/zero/1.0/
+Three.js r179.1 and its model decoders are loaded from jsDelivr at runtime.
