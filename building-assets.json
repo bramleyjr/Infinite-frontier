@@ -1,0 +1,381 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "industrial-shed",
+      "style": "industrial",
+      "title": "Modular Shed with interior",
+      "creator": "denniswoo1993",
+      "source": "https://sketchfab.com/3d-models/free-modular-shed-with-interior-30b1eb71bb0e4b889160f8283e1750c1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-industrial-shed.glb",
+      "plots": [
+        "shack",
+        "shelter"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "industrial-workshop",
+      "style": "industrial",
+      "title": "Industrial Warehouse",
+      "creator": "VertexForge",
+      "source": "https://sketchfab.com/3d-models/industrial-warehouse-e6049139a2dd412a88d127541808e1e2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-industrial-workshop.glb",
+      "plots": [
+        "workshop",
+        "hangar"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "industrial-warehouse",
+      "style": "industrial",
+      "title": "Warehouse FBX Model Free",
+      "creator": "Nicholas-3D",
+      "source": "https://sketchfab.com/3d-models/warehouse-fbx-model-free-daa7fd3ff88945298d00045ca40a4c03",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-industrial-warehouse.glb",
+      "plots": [
+        "depot"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "industrial-factory",
+      "style": "industrial",
+      "title": "Abandoned Factory Modular Kit",
+      "creator": "Andy B",
+      "source": "https://sketchfab.com/3d-models/abandoned-factory-modular-kit-ec040b2034e949ffbc106f0784deb3fc",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-industrial-factory.glb",
+      "plots": [
+        "market",
+        "tower-six",
+        "tower-nine",
+        "tower-twelve"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "industrial-power",
+      "style": "industrial",
+      "title": "V.E.P. VIII: Electric Power Station",
+      "creator": "Kevin Mercer",
+      "source": "https://sketchfab.com/3d-models/vep-viii-electric-power-station-73035ae072424c67926239eb55d22381",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-industrial-power.glb",
+      "plots": [
+        "power"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "modular-shelter",
+      "style": "modular",
+      "title": "Sci Fi Base Camp Shelter",
+      "creator": "Cosimo",
+      "source": "https://sketchfab.com/3d-models/sci-fi-base-camp-shelter-b5721b9435884684a994e16db20821e0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-modular-shelter.glb",
+      "plots": [
+        "shack",
+        "shelter",
+        "residence"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "modular-commercial",
+      "style": "modular",
+      "title": "Sci-fi Building 10",
+      "creator": "Scarecrow_original",
+      "source": "https://sketchfab.com/3d-models/sci-fi-building-10-08f1f006b4bb4e04831555cfc1a3ea49",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-modular-commercial.glb",
+      "plots": [
+        "market",
+        "workshop",
+        "depot",
+        "hangar"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "modular-clinic",
+      "style": "modular",
+      "title": "Sci-fi Building 11",
+      "creator": "Scarecrow_original",
+      "source": "https://sketchfab.com/3d-models/sci-fi-building-11-d3029779c7e54ee6afa3890b42a32098",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-modular-clinic.glb",
+      "plots": [
+        "clinic"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "modular-admin",
+      "style": "modular",
+      "title": "Futuristic Building",
+      "creator": "Jonathan",
+      "source": "https://sketchfab.com/3d-models/futuristic-building-555daf778aa245158e4b24214ccc1dbb",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-modular-admin.glb",
+      "plots": [
+        "tower-six",
+        "tower-nine",
+        "tower-twelve"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "modular-observatory",
+      "style": "modular",
+      "title": "Futuristic Observatory with Large Telescope",
+      "creator": "Inditrion Dradnon",
+      "source": "https://sketchfab.com/3d-models/futuristic-observatory-with-large-telescope-95cdd1bfbcae44d087a17ac8abbd8dd7",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-modular-observatory.glb",
+      "plots": [
+        "comms"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "garden-glass-house",
+      "style": "garden",
+      "title": "Sci-Fi Building 1",
+      "creator": "nenkea",
+      "source": "https://sketchfab.com/3d-models/sci-fi-building-1-da4d7f4c35be49baa287af0782c2171b",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-garden-glass-house.glb",
+      "plots": [
+        "residence"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "garden-studio",
+      "style": "garden",
+      "title": "Modern Minimalist Studio House",
+      "creator": "INGSOC1984",
+      "source": "https://sketchfab.com/3d-models/modern-minimalist-studio-house-93dade937d614df6a91517732eb070d4",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-garden-studio.glb",
+      "plots": [
+        "shack",
+        "shelter"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "garden-eco-tower",
+      "style": "garden",
+      "title": "Eco Tower",
+      "creator": "NanoRay",
+      "source": "https://sketchfab.com/3d-models/eco-tower-becbfdd193214550b5be2211089cb9f2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-garden-eco-tower.glb",
+      "plots": [
+        "tower-six",
+        "tower-nine",
+        "tower-twelve"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "garden-greenhouse",
+      "style": "garden",
+      "title": "Greenhouse",
+      "creator": "Ally Furnish",
+      "source": "https://sketchfab.com/3d-models/greenhouse-bf455e7e9c434bd0abc2351fb3d24975",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-garden-greenhouse.glb",
+      "plots": [
+        "greenhouse"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "garden-plaza",
+      "style": "garden",
+      "title": "Futuristic Plaza",
+      "creator": "Lexum Designs",
+      "source": "https://sketchfab.com/3d-models/futuristic-plaza-233df8946dea492390598be9884b61cb",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-garden-plaza.glb",
+      "plots": [
+        "market"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "metro-technology",
+      "style": "metro",
+      "title": "Sci-Fi Tower",
+      "creator": "Jonathan",
+      "source": "https://sketchfab.com/3d-models/sci-fi-tower-c271103cd2f84ed3992baeda6416bbb0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-metro-technology.glb",
+      "plots": [
+        "comms",
+        "tower-six"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "metro-financial",
+      "style": "metro",
+      "title": "Realistic Skyscraper 3D Model",
+      "creator": "22milkcats",
+      "source": "https://sketchfab.com/3d-models/realistic-skyscraper-3d-model-82fe5eb192f34788bf070c39fcb7a2f5",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-metro-financial.glb",
+      "plots": [
+        "tower-nine"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "metro-luxury",
+      "style": "metro",
+      "title": "Revolving Parametric Tower",
+      "creator": "Ayman.Ibrahim",
+      "source": "https://sketchfab.com/3d-models/revolving-parametric-tower-3d9a9506a57148608890ad9d7b33c1a2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-metro-luxury.glb",
+      "plots": [
+        "tower-twelve"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "metro-commercial",
+      "style": "metro",
+      "title": "Cyberpunk Building",
+      "creator": "igor.tesV",
+      "source": "https://sketchfab.com/3d-models/cyberpunk-building-e79154e588bd4a6c84fa07e9a53f3ff9",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-metro-commercial.glb",
+      "plots": [
+        "market",
+        "workshop",
+        "depot"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    },
+    {
+      "id": "metro-apartments",
+      "style": "metro",
+      "title": "Cyberpunk Background Appartment building",
+      "creator": "Jungle Jim",
+      "source": "https://sketchfab.com/3d-models/cyberpunk-background-appartment-building-65be0ddf5ca6423ba2ce907ae6d09680",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "building-metro-apartments.glb",
+      "plots": [
+        "shelter",
+        "residence"
+      ],
+      "enabled": false,
+      "review": "awaiting download and game compatibility review",
+      "yawDegrees": 0,
+      "footprintScale": 1,
+      "changes": "Not downloaded or modified"
+    }
+  ],
+  "originalAssets": [
+    {
+      "id": "modular-atlas-workshop",
+      "title": "Atlas Workshop 01",
+      "creator": "Infinite Frontier original asset (created for Josh)",
+      "style": "modular",
+      "plots": [
+        "workshop"
+      ],
+      "file": "building-modular-atlas-workshop.glb",
+      "enabled": true,
+      "review": "original exterior prototype; decoder tested, live gameplay and FPS pending",
+      "triangles": 38920,
+      "embeddedTextures": 7,
+      "source": "Original Blender model; no external building assets used"
+    }
+  ]
+}
