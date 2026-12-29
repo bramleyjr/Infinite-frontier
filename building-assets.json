@@ -372,10 +372,139 @@
       ],
       "file": "building-modular-atlas-workshop.glb",
       "enabled": true,
-      "review": "original exterior prototype; decoder tested, live gameplay and FPS pending",
+      "review": "Original Atlas workshop in-game user verified at 29\u201330 FPS in v0.1.6H.20.16.3",
       "triangles": 38920,
       "embeddedTextures": 7,
       "source": "Original Blender model; no external building assets used"
+    }
+  ],
+  "originalPacks": [
+    {
+      "style": "industrial",
+      "file": "city-industrial.glb",
+      "enabled": true,
+      "creator": "Infinite Frontier original asset kit (created for Josh)",
+      "source": "Original custom geometry and procedural texture art; no external building assets used",
+      "coreDesigns": [
+        "shelter",
+        "workshop",
+        "market",
+        "power",
+        "tower-six"
+      ],
+      "plots": [
+        "shelter",
+        "shack",
+        "residence",
+        "clinic",
+        "workshop",
+        "depot",
+        "market",
+        "power",
+        "hangar",
+        "greenhouse",
+        "water",
+        "comms",
+        "pad",
+        "tower-six",
+        "tower-nine",
+        "tower-twelve"
+      ],
+      "triangles": 62908
+    },
+    {
+      "style": "modular",
+      "file": "city-modular.glb",
+      "enabled": true,
+      "creator": "Infinite Frontier original asset kit (created for Josh)",
+      "source": "Original custom geometry and procedural texture art; no external building assets used",
+      "coreDesigns": [
+        "shelter",
+        "market",
+        "power",
+        "tower-six"
+      ],
+      "plots": [
+        "shelter",
+        "residence",
+        "clinic",
+        "depot",
+        "market",
+        "power",
+        "hangar",
+        "greenhouse",
+        "water",
+        "comms",
+        "pad",
+        "tower-six",
+        "tower-nine",
+        "tower-twelve"
+      ],
+      "triangles": 55488
+    },
+    {
+      "style": "garden",
+      "file": "city-garden.glb",
+      "enabled": true,
+      "creator": "Infinite Frontier original asset kit (created for Josh)",
+      "source": "Original custom geometry and procedural texture art; no external building assets used",
+      "coreDesigns": [
+        "shelter",
+        "workshop",
+        "market",
+        "power",
+        "tower-six"
+      ],
+      "plots": [
+        "shelter",
+        "residence",
+        "clinic",
+        "workshop",
+        "depot",
+        "market",
+        "power",
+        "hangar",
+        "greenhouse",
+        "water",
+        "comms",
+        "pad",
+        "tower-six",
+        "tower-nine",
+        "tower-twelve"
+      ],
+      "triangles": 82788
+    },
+    {
+      "style": "metro",
+      "file": "city-metro.glb",
+      "enabled": true,
+      "creator": "Infinite Frontier original asset kit (created for Josh)",
+      "source": "Original custom geometry and procedural texture art; no external building assets used",
+      "coreDesigns": [
+        "shelter",
+        "workshop",
+        "market",
+        "power",
+        "tower-six"
+      ],
+      "plots": [
+        "shelter",
+        "residence",
+        "clinic",
+        "workshop",
+        "depot",
+        "market",
+        "power",
+        "hangar",
+        "greenhouse",
+        "water",
+        "comms",
+        "pad",
+        "tower-six",
+        "tower-nine",
+        "tower-twelve"
+      ],
+      "triangles": 64320
     }
   ]
 }
