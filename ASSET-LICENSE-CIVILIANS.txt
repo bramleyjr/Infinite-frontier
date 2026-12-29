@@ -1,0 +1,14 @@
+INFINITE FRONTIER v0.1.6H.20.7 — Colony Overhaul
+
+Civilian character assets:
+- Six clothed and rigged mobile GLB character variants generated specifically for Infinite Frontier using MakeHuman's MPFB 2.0.18 body, morphs and game-engine rig and the MakeHuman system CC0 hair, skin, clothes, eye and shoe assets.
+- Source: https://github.com/makehumancommunity/mpfb2/tree/v2.0.18
+- Asset license: https://github.com/makehumancommunity/mpfb2/blob/v2.0.18/LICENSE.ASSETS.md
+- System asset archive: https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip
+- CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+- Original asset holders include Data Collection AB, Joel Palmius, Jonas Hauquier and other MakeHuman contributors (see upstream license notices).
+- Bodies, clothes and textures have been fitted, baked, resized and simplified; new procedural skeletal animation clips have been authored for idle, walk, work and talk. The MPFB generator/add-on is not included in this game update.
+- No Innerscene downloads are included. The Innerscene server returned notice meshes, not valid character assets.
+- The colony dome is new original procedural geometry rebuilt for the game's one-square-kilometre terrain-following habitat, inspired by geodesic architecture. The Mint/Quaternius reference dome was inspected but not distributed: the original small-scale opaque model was not suitable for the transparent terrain-adapted shell.
+
+Existing game asset notices remain unchanged; retain the older ASSET-LICENSE.txt in the repository.
